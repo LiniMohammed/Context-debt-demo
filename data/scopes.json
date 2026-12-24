@@ -1,0 +1,8 @@
+{
+  "list_impacts":              {"scope": "read",  "who": "No approval needed"},
+  "draft_acceptance_criteria": {"scope": "draft", "who": "A developer accepts or edits"},
+  "draft_text_change":         {"scope": "draft", "who": "Product Owner approves (legal for policy text)"},
+  "run_tests":                 {"scope": "act",   "who": "Allowed: reversible and logged"},
+  "update_requirement":        {"scope": "draft", "who": "Product Owner approves"},
+  "notify_customers":          {"scope": "never", "who": "A person decides, every time"}
+}

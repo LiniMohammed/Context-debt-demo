@@ -1,0 +1,29 @@
+from,to,relation,reason,status,author
+SR-30,BR-12,satisfies,The checkout shows the return window set in BR-12.,confirmed,person
+SR-31,BR-12,satisfies,Checks each return against the return window set in BR-12.,confirmed,person
+SR-32,BR-12,satisfies,Refunds approved returns to the original payment method.,confirmed,person
+SR-33,SR-31,supports,Provides the delivery date the refund engine starts counting from.,confirmed,person
+SR-50,BR-12,depends on,Points are posted only after the BR-12 return window closes.,confirmed,person
+SR-52,BR-12,satisfies,Stops labels once the BR-12 return window closes.,confirmed,person
+SR-53,BR-12,satisfies,Emails the label after a return is requested.,confirmed,person
+SR-54,BR-16,satisfies,Damaged-item exchanges follow their own rule.,confirmed,person
+SR-40,BR-11,satisfies,Accepts the payment methods in BR-11.,confirmed,person
+SR-41,BR-10,satisfies,Secures account recovery for BR-10.,confirmed,person
+SR-45,BR-15,satisfies,Keeps tracking information current.,confirmed,person
+SR-46,BR-13,satisfies,Applies the free-shipping threshold in BR-13.,confirmed,person
+TC-70,SR-31,verifies,Tests a return just inside the return window (day 29).,confirmed,person
+TC-71,SR-31,verifies,Tests a return just after the return window (day 31).,confirmed,person
+TC-72,SR-32,verifies,Tests refund timing.,confirmed,person
+TC-73,SR-44,verifies,Tests the shipping cut-off.,confirmed,person
+TC-74,SR-45,verifies,Tests tracking freshness.,confirmed,person
+POL-3,BR-12,supports,Publishes the return window to customers.,confirmed,person
+MSG-5,BR-12,supports,Tells each customer their return deadline.,confirmed,person
+MSG-6,SR-44,supports,Tells customers the shipping time.,confirmed,person
+PROC-2,BR-12,supports,Support staff check each request against the return window.,confirmed,person
+PROC-3,BR-12,supports,The warehouse handles items once a return arrives.,confirmed,person
+TRN-4,BR-12,supports,Trains staff on the return window rule.,confirmed,person
+TRN-5,SR-44,supports,Trains staff on packing and shipping.,confirmed,person
+FAQ-1,BR-12,supports,Answers how long customers have to return an item.,confirmed,person
+FIN-1,BR-12,depends on,The returns reserve is estimated from the return window.,confirmed,person
+SR-51,BR-12,relates to,Aligns with industry standard.,draft,ai
+SR-44,BR-12,relates to,Both describe a number of days.,draft,ai

@@ -1,0 +1,36 @@
+id,type,technical,text
+BR-10,business,yes,Customers can create an account with an email address and a password.
+BR-11,business,yes,Customers can pay by card or PayPal at checkout.
+BR-12,business,yes,Customers can return an item within 30 days of delivery for a full refund.
+BR-13,business,yes,Orders over $50 ship free.
+BR-14,business,yes,Loyalty members earn 1 point for every $1 they spend.
+BR-15,business,yes,Customers can track the status of their order online.
+BR-16,business,yes,Damaged items can be exchanged at no cost.
+SR-30,system,yes,"The checkout shall show a summary of the returns policy, including the return window, before payment."
+SR-31,system,yes,The refund engine shall approve a return only if the request date is within the return window.
+SR-32,system,yes,The refund engine shall refund approved returns to the original payment method within 5 business days.
+SR-33,system,yes,The order service shall store the delivery date of every order.
+SR-40,system,yes,The payment service shall accept card and PayPal payments.
+SR-41,system,yes,A password reset link shall expire 24 hours after it is sent.
+SR-44,system,yes,Orders placed before 2 p.m. shall ship within 2 business days.
+SR-45,system,yes,The tracking page shall update within 15 minutes of a carrier scan.
+SR-46,system,yes,The checkout shall apply free shipping automatically to orders over $50.
+SR-50,system,yes,"Loyalty points shall be posted 30 days after delivery, once the return window has closed."
+SR-51,system,yes,Loyalty points shall be removed when an order is refunded.
+SR-52,system,yes,The returns portal shall not create a return label after the return window closes.
+SR-53,system,yes,The returns portal shall email the return label within 1 hour of a return request.
+SR-54,system,yes,Exchanges for damaged items shall not require a return label payment.
+TC-70,test,yes,A return requested 29 days after delivery is approved.
+TC-71,test,yes,A return requested 31 days after delivery is refused.
+TC-72,test,yes,An approved refund reaches the original card within 5 business days.
+TC-73,test,yes,An order placed at 1:59 p.m. ships within 2 business days.
+TC-74,test,yes,The tracking page updates within 15 minutes of a scan.
+POL-3,policy,no,Returns policy page: You can return items within 30 days of delivery.
+MSG-5,customer message,no,"Order confirmation email: Changed your mind? You can return this order within 30 days."
+MSG-6,customer message,no,Shipping confirmation email: Your order ships within 2 business days.
+PROC-2,procedure,no,Customer-service script: confirm the request is within 30 days of delivery before approving a return.
+PROC-3,procedure,no,Warehouse procedure: inspect returned items within 2 days of arrival.
+TRN-4,training,no,Staff training: returns-handling module covering the 30-day return rule.
+TRN-5,training,no,Staff training: packing and shipping basics.
+FAQ-1,help content,no,Help-centre FAQ: How long do I have to return an item? Answer: 30 days from delivery.
+FIN-1,finance,no,Monthly returns reserve estimated from the 30-day return rate.

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "CR-7",
+    "changes": "BR-12",
+    "text": "The return window drops from 30 days to 14 days after delivery. BR-12 becomes: Customers can return an item within 14 days of delivery for a full refund.",
+    "impacted": ["SR-30", "SR-31", "SR-50", "SR-52", "TC-70", "TC-71", "POL-3", "MSG-5", "PROC-2", "TRN-4", "FAQ-1", "FIN-1"]
+  }
+]
